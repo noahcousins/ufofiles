@@ -18,6 +18,7 @@ const KNOWN_RELEASES = [
   "release-6",
   "release-7",
   "release-8",
+  "release-9",
   // Historical (pre-PURSUE) releases
   "1949-project-grudge",
   "1952-pentagon-press-conference",

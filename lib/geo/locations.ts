@@ -136,6 +136,7 @@ export const LOCATION_COORDS: Record<string, [number, number]> = {
   Indiana: [40.0, -86.1],
   "Las Vegas, Nevada": [36.17, -115.14],
   Massachusetts: [41.9, -70.4], // Cape Cod side, clear of Boston
+  Maryland: [39.4, -76.6], // north of Baltimore, clear of the D.C. pin
   Michigan: [44.3, -85.6],
   Montana: [47.0, -109.6],
   Nebraska: [41.5, -99.8],
@@ -144,6 +145,9 @@ export const LOCATION_COORDS: Record<string, [number, number]> = {
   "San Francisco, California": [37.77, -122.42],
   "Tremonton, Utah": [41.71, -112.17],
   Utah: [39.3, -111.7],
+  Arizona: [34.2, -111.7],
+  Vermont: [44.0, -72.7],
+  "West Virginia": [38.6, -80.6],
   "Washington State": [47.4, -120.5],
 
   // ── Broad / meta regions ───────────────────────────────────
@@ -207,6 +211,7 @@ export const LOCATION_ALIASES: Record<string, string | string[]> = {
   // Several places in one string
   "Ladakh, Nepal | Skkim, India | Bhutam": ["India", "Nepal", "Bhutan"],
   "Montana, Utah": ["Montana", "Utah"],
+  "Virginia and West Virginia": ["Virginia", "West Virginia"],
   "Northeastern U.S.; Afghanistan": [
     "Northeastern United States",
     "Afghanistan",
@@ -217,7 +222,11 @@ export const LOCATION_ALIASES: Record<string, string | string[]> = {
  * Strings that deliberately have no point on the map. Listed so tooling can
  * tell them apart from strings nobody has mapped yet.
  */
-export const UNMAPPABLE_LOCATIONS = new Set(["Various"])
+export const UNMAPPABLE_LOCATIONS = new Set([
+  "Various",
+  // Undisclosed on purpose by AARO
+  "National Security Site",
+])
 
 /**
  * Resolve a raw incident_location string to the LOCATION_COORDS keys it

@@ -52,6 +52,12 @@ const RELEASE_OG_IMAGES: Record<
       "Official release of declassified UFO and UAP files from November 20, 2026.",
     image: `${process.env.NEXT_PUBLIC_WORKER_URL}/assets/static/release-08-og-image.jpg`,
   },
+  "release-9": {
+    title: "Official UFO Files Release 09 | [ufo]files",
+    description:
+      "Official release of declassified UFO and UAP files from December 11, 2026.",
+    image: `${process.env.NEXT_PUBLIC_WORKER_URL}/assets/static/release-09-og-image.jpg`,
+  },
 }
 
 export async function generateMetadata({
